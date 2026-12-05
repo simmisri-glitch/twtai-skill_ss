@@ -17,6 +17,11 @@
       "name": "docs-lsp",
       "source": "./plugins/docs-lsp",
       "description": "A Markdown documentation language server: go-to-definition on links, backlinks on headings, and live broken-link diagnostics. No binary to install."
+    },
+    {
+      "name": "review-ds",
+      "source": "./plugins/review-ds",
+      "description": "A Markdown file to review the ds end-to-end."
     }
   ]
 }
